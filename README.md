@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0164-maximum-gap](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0198-house-robber) |
+| [0204-count-primes](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0229-majority-element-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0485-max-consecutive-ones) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0070-climbing-stairs) |
+| [0204-count-primes](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0204-count-primes) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [3360-stone-removal-game](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -306,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Newton's Method
@@ -375,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0204-count-primes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Bucket Sort
 |  |
@@ -396,4 +400,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
