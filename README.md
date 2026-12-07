@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0164-maximum-gap](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0169-majority-element) |
+| [0179-largest-number](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0179-largest-number) |
 | [0198-house-robber](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0229-majority-element-ii) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0088-merge-sorted-array) |
 | [0164-maximum-gap](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0169-majority-element) |
+| [0179-largest-number](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0179-largest-number) |
 | [0229-majority-element-ii](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0229-majority-element-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -242,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0179-largest-number](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0179-largest-number) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Stack
 |  |
@@ -290,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0049-group-anagrams) |
+| [0179-largest-number](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0179-largest-number) |
 | [1021-remove-outermost-parentheses](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
