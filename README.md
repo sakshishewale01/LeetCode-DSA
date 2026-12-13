@@ -254,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
+| [0071-simplify-path](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0071-simplify-path) |
 | [0155-min-stack](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0232-implement-queue-using-stacks) |
@@ -296,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0049-group-anagrams) |
+| [0071-simplify-path](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0071-simplify-path) |
 | [0179-largest-number](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0179-largest-number) |
 | [1021-remove-outermost-parentheses](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
