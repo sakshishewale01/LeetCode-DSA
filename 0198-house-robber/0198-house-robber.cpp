@@ -1,6 +1,6 @@
 class Solution{
 public:
-    int rob(vector<int> & nums)
+    int rob(vector<int>& nums)
     {
         int n = nums.size();
 
@@ -17,9 +17,8 @@ public:
         {
             int rob = nums[i] + dp[i-2];
             int skip = dp[i-1];
-            dp[i] = max(rob,skip);
+            dp[i] = max(skip,rob);
         }
-
         return dp[n-1];
     }
 };
