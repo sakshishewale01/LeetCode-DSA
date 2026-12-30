@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0229-majority-element-ii) |
+| [0322-coin-change](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0322-coin-change) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0493-reverse-pairs) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0322-coin-change) |
 | [0931-minimum-falling-path-sum](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0931-minimum-falling-path-sum) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -390,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0322-coin-change](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0547-number-of-provinces) |
 | [1267-count-servers-that-communicate](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/1267-count-servers-that-communicate) |
 ## Memoization
@@ -458,4 +461,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
