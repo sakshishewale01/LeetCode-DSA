@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0059-spiral-matrix-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/2295-replace-elements-in-an-array) |
+| [3174-clear-digits](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/3360-stone-removal-game) |
 ## Matrix
 |  |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0895-maximum-frequency-stack](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/0895-maximum-frequency-stack) |
 | [1021-remove-outermost-parentheses](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3174-clear-digits](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/3174-clear-digits) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -322,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1844-replace-all-digits-with-characters](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3174-clear-digits](https://github.com/sakshishewale01/LeetCode-DSA/tree/master/3174-clear-digits) |
 ## Sliding Window
 |  |
 | ------- |
